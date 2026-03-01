@@ -7,7 +7,7 @@ fi
 
 cd /home/user/catkin_ws
 
-catkin_make --pkg darknet_ros darknet_ros_3d 
+catkin_make --pkg darknet_ros darknet_ros_3d mpc_ros time_mpc_planner
 
 if [ -f ./devel/setup.bash ]; then
   source ./devel/setup.bash
